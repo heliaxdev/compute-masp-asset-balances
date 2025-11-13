@@ -48,6 +48,8 @@ async fn main() {
     }
 
     for vk in vks {
+        // NOTE: only using a payment address here for the sake
+        // of displaying something
         let pa: PaymentAddress = vk.to_payment_address(DIVERSIFIER).unwrap().into();
         println!("processing {pa}");
 
