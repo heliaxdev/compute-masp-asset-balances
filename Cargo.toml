@@ -1,0 +1,9 @@
+[package]
+name = "compute_masp_asset_balances"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+namada_sdk = "0.150.2"
+tendermint-rpc = { version = "0.40.4", features = ["http-client"] }
+tokio = { version = "1.48.0", features = ["full"] }
